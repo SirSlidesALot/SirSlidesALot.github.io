@@ -59,27 +59,17 @@
     {
      "full": "maps/bavella/01.jpg",
      "thumb": "maps/bavella/01_t.jpg",
-     "caption": "The Aiguilles de Bavella from the col"
+     "caption": "The D268 climbing through pines"
     },
     {
      "full": "maps/bavella/02.jpg",
      "thumb": "maps/bavella/02_t.jpg",
-     "caption": "At the pass"
+     "caption": "From the bench at the col, north-west to the Aiguilles de Bavella and Punta Macao"
     },
     {
      "full": "maps/bavella/03.jpg",
      "thumb": "maps/bavella/03_t.jpg",
-     "caption": "The D268 climbing through pines"
-    },
-    {
-     "full": "maps/bavella/04.jpg",
-     "thumb": "maps/bavella/04_t.jpg",
-     "caption": "A bend on the D268"
-    },
-    {
-     "full": "maps/bavella/05.jpg",
-     "thumb": "maps/bavella/05_t.jpg",
-     "caption": "The eastern hairpins from above"
+     "caption": "What the bench sees: the Aiguilles de Bavella, north-west of the col"
     }
    ],
    "params_generated_utc": "2026-09-29T02:36:00+00:00",
@@ -452,26 +442,6 @@
      "full": "maps/blackbear/03.jpg",
      "thumb": "maps/blackbear/03_t.jpg",
      "caption": "Over the Tomboy mine site, west-south-west along the Imogene Pass road towards Ajax Peak and Silver Lake Basin"
-    },
-    {
-     "full": "maps/blackbear/04.jpg",
-     "thumb": "maps/blackbear/04_t.jpg",
-     "caption": "Near the top of the Imogene Pass road at about 4,000 m, north-north-east over the tundra to United States Mountain"
-    },
-    {
-     "full": "maps/blackbear/05.jpg",
-     "thumb": "maps/blackbear/05_t.jpg",
-     "caption": "On the Imogene Pass road, looking east up the climb: 277 m in 1.4 km"
-    },
-    {
-     "full": "maps/blackbear/06.jpg",
-     "thumb": "maps/blackbear/06_t.jpg",
-     "caption": "The map's area from Sentinel-2, August 2021: spruce-fir forest in the valleys, scree and tundra on the ridges above the treeline, a few dark tarns"
-    },
-    {
-     "full": "maps/blackbear/07.jpg",
-     "thumb": "maps/blackbear/07_t.jpg",
-     "caption": "The relief and its roads: Black Bear Pass in magenta, Imogene Pass in yellow, paved roads (US 550 among them) in white, other gravel roads in orange, tracks in tan; cyan dots are fords, blue dots waterfalls, red squares the passes"
     }
    ],
    "params_generated_utc": "2026-10-19T23:22:28+00:00",
@@ -838,17 +808,12 @@
     {
      "full": "maps/deadhorse/02.jpg",
      "thumb": "maps/deadhorse/02_t.jpg",
-     "caption": "The Shafer Trail's switchbacks from above the Shafer Canyon Overlook"
+     "caption": "The Shafer Basin and the Island in the Sky rim from high above the basin"
     },
     {
      "full": "maps/deadhorse/03.jpg",
      "thumb": "maps/deadhorse/03_t.jpg",
-     "caption": "The Shafer Basin and the Island in the Sky rim from high above the basin"
-    },
-    {
-     "full": "maps/deadhorse/04.jpg",
-     "thumb": "maps/deadhorse/04_t.jpg",
-     "caption": "A stone bench at the rim of Dead Horse Point, the gooseneck 600 m below"
+     "caption": "From the bench on the rim, south-west over the canyon, the Shafer Trail below"
     }
    ],
    "params_generated_utc": "2026-10-25T05:01:32+00:00",
@@ -1211,12 +1176,17 @@
     {
      "full": "maps/fjallabak/01.jpg",
      "thumb": "maps/fjallabak/01_t.jpg",
-     "caption": "A ford on the way through the highlands"
+     "caption": "The highlands from high above, north over Halldórsfell"
     },
     {
      "full": "maps/fjallabak/02.jpg",
      "thumb": "maps/fjallabak/02_t.jpg",
-     "caption": "Gravel, water and rhyolite hills"
+     "caption": "From the bench above Landmannalaugar, north-north-east over the Landmannalaugavegur"
+    },
+    {
+     "full": "maps/fjallabak/03.jpg",
+     "thumb": "maps/fjallabak/03_t.jpg",
+     "caption": "The long lens from the bench: Landmannalaugar and the Fjallabaksleið nyrðri"
     }
    ],
    "params_generated_utc": "2026-10-14T05:16:56+00:00",
@@ -1578,27 +1548,17 @@
     {
      "full": "maps/glockner/01.jpg",
      "thumb": "maps/glockner/01_t.jpg",
-     "caption": "From the signature bench above the Pasterze, west over the glacier's tongue and lake toward the Grossglockner"
+     "caption": "From the Edelweissspitze, 2570 m, south-west to the Glockner group"
     },
     {
      "full": "maps/glockner/02.jpg",
      "thumb": "maps/glockner/02_t.jpg",
-     "caption": "From the Edelweissspitze, 2570 m, south-west to the Glockner group"
+     "caption": "From the bench above the Pasterze, west to the Kellerswand and the Glocknerkar"
     },
     {
      "full": "maps/glockner/03.jpg",
      "thumb": "maps/glockner/03_t.jpg",
-     "caption": "Heiligenblut from above, looking south down the Möll valley"
-    },
-    {
-     "full": "maps/glockner/04.jpg",
-     "thumb": "maps/glockner/04_t.jpg",
-     "caption": "The map's area from Sentinel-2, September 2023: the glaciers of the Glockner group and the Pasterze tongue with its lake, the green Fuscher valley"
-    },
-    {
-     "full": "maps/glockner/05.jpg",
-     "thumb": "maps/glockner/05_t.jpg",
-     "caption": "The relief and its roads: the toll road with the Edelweiss spur and the Gletscherstrasse in magenta, other main roads in orange, minor roads in white, tracks in cyan; the red square is the map's box"
+     "caption": "The long lens from the bench, west into the Glocknerkar"
     }
    ],
    "params_generated_utc": "2026-10-23T03:49:28+00:00",
@@ -1970,12 +1930,7 @@
     {
      "full": "maps/blackcanyon/03.jpg",
      "thumb": "maps/blackcanyon/03_t.jpg",
-     "caption": "The map's area from Sentinel-2, June 2023: the Gunnison River winding through the canyon, the rims wooded with oak and pinyon; the white boxes are the planned sky courses"
-    },
-    {
-     "full": "maps/blackcanyon/04.jpg",
-     "thumb": "maps/blackcanyon/04_t.jpg",
-     "caption": "The relief and its roads: paved rim and canyon roads in red, gravel and minor roads in yellow, tracks in cyan, the river in blue; white boxes are the planned sky courses"
+     "caption": "What the bench sees: east across the Black Canyon to Mesa Inclinado"
     }
    ],
    "params_generated_utc": "2026-10-21T16:53:41+00:00",
@@ -2343,27 +2298,12 @@
     {
      "full": "maps/hardknott/02.jpg",
      "thumb": "maps/hardknott/02_t.jpg",
-     "caption": "A bend on Hardknott's east side, looking down towards Cockley Beck"
+     "caption": "A walled lane in Little Langdale"
     },
     {
      "full": "maps/hardknott/03.jpg",
      "thumb": "maps/hardknott/03_t.jpg",
-     "caption": "Hardknott's east side from the air, down to Cockley Beck"
-    },
-    {
-     "full": "maps/hardknott/04.jpg",
-     "thumb": "maps/hardknott/04_t.jpg",
-     "caption": "A walled lane in Little Langdale"
-    },
-    {
-     "full": "maps/hardknott/05.jpg",
-     "thumb": "maps/hardknott/05_t.jpg",
-     "caption": "Coniston Water from the air, down the lake from its head"
-    },
-    {
-     "full": "maps/hardknott/06.jpg",
-     "thumb": "maps/hardknott/06_t.jpg",
-     "caption": "Coniston Water from the east shore, across to the Old Man of Coniston"
+     "caption": "From the bench, west-south-west down Hardknott Pass towards Whahouse Bridge"
     }
    ],
    "params_generated_utc": "2026-10-11T21:45:20+00:00",
@@ -2736,17 +2676,7 @@
     {
      "full": "maps/hierro/03.jpg",
      "thumb": "maps/hierro/03_t.jpg",
-     "caption": "From the signature bench on the rim: El Golfo's bay and wall, 640 m down to the Atlantic"
-    },
-    {
-     "full": "maps/hierro/04.jpg",
-     "thumb": "maps/hierro/04_t.jpg",
-     "caption": "La Restinga and the lava coast from just off the harbour"
-    },
-    {
-     "full": "maps/hierro/05.jpg",
-     "thumb": "maps/hierro/05_t.jpg",
-     "caption": "Over El Hierro's north-east, looking west across the uplands and their tracks"
+     "caption": "From the bench on the rim, south-west over El Golfo to Las Puntas and the sea"
     }
    ],
    "params_generated_utc": "2026-11-21T12:41:04+00:00",
@@ -3119,17 +3049,7 @@
     {
      "full": "maps/hiraethog/03.jpg",
      "thumb": "maps/hiraethog/03_t.jpg",
-     "caption": "The junction at Cerrigydrudion"
-    },
-    {
-     "full": "maps/hiraethog/04.jpg",
-     "thumb": "maps/hiraethog/04_t.jpg",
-     "caption": "Cerrigydrudion's slate roofs from the south-west"
-    },
-    {
-     "full": "maps/hiraethog/05.jpg",
-     "thumb": "maps/hiraethog/05_t.jpg",
-     "caption": "At the wheel on the A543, heading north over the moor"
+     "caption": "From the bench on the moor, south-east over Hiraethog towards Bryn Maen"
     }
    ],
    "params_generated_utc": "2026-10-11T17:23:30+00:00",
@@ -3500,7 +3420,7 @@
     {
      "full": "maps/jeju/03.jpg",
      "thumb": "maps/jeju/03_t.jpg",
-     "caption": "Jeju City and its harbour"
+     "caption": "From the bench in the highland, east towards the oreum cones"
     }
    ],
    "params_generated_utc": "2026-10-09T11:14:34+00:00",
@@ -3874,17 +3794,7 @@
     {
      "full": "maps/kent_group/03.jpg",
      "thumb": "maps/kent_group/03_t.jpg",
-     "caption": "The track near the top of the light climb"
-    },
-    {
-     "full": "maps/kent_group/04.jpg",
-     "thumb": "maps/kent_group/04_t.jpg",
-     "caption": "Deal Island's lightstation houses, from the south-east"
-    },
-    {
-     "full": "maps/kent_group/05.jpg",
-     "thumb": "maps/kent_group/05_t.jpg",
-     "caption": "From the signature bench by the Deal Island light, north-west toward Dover and Erith"
+     "caption": "From the bench, north-west across Deal Island to Barn Hill"
     }
    ],
    "params_generated_utc": "2026-10-07T17:54:04+00:00",
@@ -4650,32 +4560,17 @@
     {
      "full": "maps/masca/01.jpg",
      "thumb": "maps/masca/01_t.jpg",
-     "caption": "From Risco Verde on the TF-436, west-south-west down the Masca valley to Lomo de Masca, the Roque de la Fortaleza above it"
+     "caption": "Masca and its gorge from the air"
     },
     {
      "full": "maps/masca/02.jpg",
      "thumb": "maps/masca/02_t.jpg",
-     "caption": "From the Montaña del Conde, east-north-east over El Palmar and Las Huertas, the road to Teno Alto in front"
+     "caption": "The climb to the Cherfe pass"
     },
     {
      "full": "maps/masca/03.jpg",
      "thumb": "maps/masca/03_t.jpg",
-     "caption": "The TF-436 below the Pico del Cuervo, looking west-north-west towards the sea"
-    },
-    {
-     "full": "maps/masca/04.jpg",
-     "thumb": "maps/masca/04_t.jpg",
-     "caption": "Masca and its gorge from the air"
-    },
-    {
-     "full": "maps/masca/05.jpg",
-     "thumb": "maps/masca/05_t.jpg",
-     "caption": "The climb to the Cherfe pass"
-    },
-    {
-     "full": "maps/masca/06.jpg",
-     "thumb": "maps/masca/06_t.jpg",
-     "caption": "Cliffs of the Teno coast"
+     "caption": "From the bench, west-north-west down the Masca valley to the sea in the evening sun"
     }
    ],
    "params_generated_utc": "2026-10-06T13:11:46+00:00",
@@ -5047,32 +4942,7 @@
     {
      "full": "maps/naxos_island/03.jpg",
      "thumb": "maps/naxos_island/03_t.jpg",
-     "caption": "Chalki in the Tragea valley"
-    },
-    {
-     "full": "maps/naxos_island/04.jpg",
-     "thumb": "maps/naxos_island/04_t.jpg",
-     "caption": "Filoti on the slopes of Mount Zas"
-    },
-    {
-     "full": "maps/naxos_island/05.jpg",
-     "thumb": "maps/naxos_island/05_t.jpg",
-     "caption": "The road down from Moni"
-    },
-    {
-     "full": "maps/naxos_island/06.jpg",
-     "thumb": "maps/naxos_island/06_t.jpg",
-     "caption": "Inland hills"
-    },
-    {
-     "full": "maps/naxos_island/07.jpg",
-     "thumb": "maps/naxos_island/07_t.jpg",
-     "caption": "The salt pans on the south-west coast"
-    },
-    {
-     "full": "maps/naxos_island/08.jpg",
-     "thumb": "maps/naxos_island/08_t.jpg",
-     "caption": "A stone bench above the sea"
+     "caption": "From the bench, east-north-east over the Aegean and the Naxos coast"
     }
    ],
    "params_generated_utc": "2026-11-14T14:35:36+00:00",
@@ -5439,7 +5309,7 @@
     {
      "full": "maps/ouessant/01.jpg",
      "thumb": "maps/ouessant/01_t.jpg",
-     "caption": "The bay of Lampaul"
+     "caption": "The north-east cliffs from above"
     },
     {
      "full": "maps/ouessant/02.jpg",
@@ -5449,27 +5319,7 @@
     {
      "full": "maps/ouessant/03.jpg",
      "thumb": "maps/ouessant/03_t.jpg",
-     "caption": "The north-east cliffs from above"
-    },
-    {
-     "full": "maps/ouessant/04.jpg",
-     "thumb": "maps/ouessant/04_t.jpg",
-     "caption": "The spire of Saint-Pol-Aurélien over Lampaul"
-    },
-    {
-     "full": "maps/ouessant/05.jpg",
-     "thumb": "maps/ouessant/05_t.jpg",
-     "caption": "The chapel of Notre-Dame d'Espérance"
-    },
-    {
-     "full": "maps/ouessant/06.jpg",
-     "thumb": "maps/ouessant/06_t.jpg",
-     "caption": "The chapel of Notre-Dame de Bon Voyage"
-    },
-    {
-     "full": "maps/ouessant/07.jpg",
-     "thumb": "maps/ouessant/07_t.jpg",
-     "caption": "The Karaes windmill"
+     "caption": "The long lens from the bench, west-south-west over the rocks to the sea"
     }
    ],
    "params_generated_utc": "2026-09-29T03:48:23+00:00",
@@ -6598,22 +6448,7 @@
     {
      "full": "maps/soelden/03.jpg",
      "thumb": "maps/soelden/03_t.jpg",
-     "caption": "A gravel alm track on the high meadows south-west of Sölden, the Vorderer Brunnenkogel across the valley"
-    },
-    {
-     "full": "maps/soelden/04.jpg",
-     "thumb": "maps/soelden/04_t.jpg",
-     "caption": "Above the Kleble Alm road, across the Ötztal to Sölden and the Gaislach Alm track"
-    },
-    {
-     "full": "maps/soelden/05.jpg",
-     "thumb": "maps/soelden/05_t.jpg",
-     "caption": "Sölden from the forest on the west side, the east side's alm tracks across the valley"
-    },
-    {
-     "full": "maps/soelden/06.jpg",
-     "thumb": "maps/soelden/06_t.jpg",
-     "caption": "A stone bench by Heide Alm, the Söldenkogel across the Ötztal"
+     "caption": "From the bench, north-north-east across the Ötztal to the alms and the far peaks"
     }
    ],
    "params_generated_utc": "2026-10-21T06:46:57+00:00",
@@ -6980,37 +6815,17 @@
     {
      "full": "maps/thasos_island/02.jpg",
      "thumb": "maps/thasos_island/02_t.jpg",
-     "caption": "The road into Panagia"
+     "caption": "Golden Beach"
     },
     {
      "full": "maps/thasos_island/03.jpg",
      "thumb": "maps/thasos_island/03_t.jpg",
-     "caption": "Two churches on the coast road at Limenaria"
+     "caption": "Pine-covered ridges above the sea"
     },
     {
      "full": "maps/thasos_island/04.jpg",
      "thumb": "maps/thasos_island/04_t.jpg",
-     "caption": "Golden Beach"
-    },
-    {
-     "full": "maps/thasos_island/05.jpg",
-     "thumb": "maps/thasos_island/05_t.jpg",
-     "caption": "Mount Athos from the south-west coast"
-    },
-    {
-     "full": "maps/thasos_island/06.jpg",
-     "thumb": "maps/thasos_island/06_t.jpg",
-     "caption": "Pine-covered ridges above the sea"
-    },
-    {
-     "full": "maps/thasos_island/07.jpg",
-     "thumb": "maps/thasos_island/07_t.jpg",
-     "caption": "A chapel beside a mountain road"
-    },
-    {
-     "full": "maps/thasos_island/08.jpg",
-     "thumb": "maps/thasos_island/08_t.jpg",
-     "caption": "A road through the olive groves"
+     "caption": "From the bench above the Thasos-Limenaria coast road, south-south-west over the sea"
     }
    ],
    "params_generated_utc": "2026-11-14T16:28:44+00:00",
@@ -7373,32 +7188,17 @@
     {
      "full": "maps/tremola/01.jpg",
      "thumb": "maps/tremola/01_t.jpg",
-     "caption": "The hairpins of the Val Tremola"
+     "caption": "Cobbled hairpins stacked on the slope"
     },
     {
      "full": "maps/tremola/02.jpg",
      "thumb": "maps/tremola/02_t.jpg",
-     "caption": "Cobbled hairpins stacked on the slope"
+     "caption": "Above the Tremola, west-south-west over the new Gotthard road"
     },
     {
      "full": "maps/tremola/03.jpg",
      "thumb": "maps/tremola/03_t.jpg",
-     "caption": "Driver's eye on the cobbles"
-    },
-    {
-     "full": "maps/tremola/04.jpg",
-     "thumb": "maps/tremola/04_t.jpg",
-     "caption": "The Leventina valley below the pass"
-    },
-    {
-     "full": "maps/tremola/05.jpg",
-     "thumb": "maps/tremola/05_t.jpg",
-     "caption": "The cobbled Tremola winding down from Tramiora"
-    },
-    {
-     "full": "maps/tremola/06.jpg",
-     "thumb": "maps/tremola/06_t.jpg",
-     "caption": "The Gotthard roads above Airolo, from La C'are"
+     "caption": "From the bench, east-south-east down the Tremola's hairpins towards Nante"
     }
    ],
    "params_generated_utc": "2026-10-11T06:03:25+00:00",
@@ -7765,12 +7565,12 @@
     {
      "full": "maps/trollstigen/02.jpg",
      "thumb": "maps/trollstigen/02_t.jpg",
-     "caption": "The E136 under the Romsdal peaks"
+     "caption": "Romsdal's mountains from above"
     },
     {
      "full": "maps/trollstigen/03.jpg",
      "thumb": "maps/trollstigen/03_t.jpg",
-     "caption": "Romsdal's mountains from above"
+     "caption": "From the bench above Trollstigen's hairpins, north-north-east down the Isterdal valley"
     }
    ],
    "params_generated_utc": "2026-10-11T21:58:41+00:00",
@@ -8134,27 +7934,17 @@
     {
      "full": "maps/turini/01.jpg",
      "thumb": "maps/turini/01_t.jpg",
-     "caption": "Looking across the valleys from a viewpoint"
+     "caption": "On the Authion loop"
     },
     {
      "full": "maps/turini/02.jpg",
      "thumb": "maps/turini/02_t.jpg",
-     "caption": "On the Authion loop"
+     "caption": "High road with the coast beyond"
     },
     {
      "full": "maps/turini/03.jpg",
      "thumb": "maps/turini/03_t.jpg",
-     "caption": "High road with the coast beyond"
-    },
-    {
-     "full": "maps/turini/04.jpg",
-     "thumb": "maps/turini/04_t.jpg",
-     "caption": "West from Cabanes Vieilles over the forests"
-    },
-    {
-     "full": "maps/turini/05.jpg",
-     "thumb": "maps/turini/05_t.jpg",
-     "caption": "The Authion circuit at Mille Fourches"
+     "caption": "From the bench, north-east over the Col de Turini road to the Cime des Vallières"
     }
    ],
    "params_generated_utc": "2026-10-11T18:26:40+00:00",
@@ -8900,22 +8690,12 @@
     {
      "full": "maps/wakatipu/02.jpg",
      "thumb": "maps/wakatipu/02_t.jpg",
-     "caption": "From the signature bench, over the basin to Frankton and Lake Hayes"
+     "caption": "From the bench on the Crown Range Road, west-south-west over Arrow Junction to the basin"
     },
     {
      "full": "maps/wakatipu/03.jpg",
      "thumb": "maps/wakatipu/03_t.jpg",
-     "caption": "The Remarkables road climbing across the bare tussock slopes"
-    },
-    {
-     "full": "maps/wakatipu/04.jpg",
-     "thumb": "maps/wakatipu/04_t.jpg",
-     "caption": "Lake Wakatipu's shore at Frankton"
-    },
-    {
-     "full": "maps/wakatipu/05.jpg",
-     "thumb": "maps/wakatipu/05_t.jpg",
-     "caption": "The Crown Range road's zig-zag above the basin"
+     "caption": "The long lens from the bench: Arrow Junction and the Gibbston Highway"
     }
    ],
    "params_generated_utc": "2026-11-21T15:54:00+00:00",
