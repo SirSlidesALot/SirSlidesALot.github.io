@@ -3795,6 +3795,11 @@
      "full": "maps/kent_group/03.jpg",
      "thumb": "maps/kent_group/03_t.jpg",
      "caption": "From the bench, north-west across Deal Island to Barn Hill"
+    },
+    {
+     "full": "maps/kent_group/04.jpg",
+     "thumb": "maps/kent_group/04_t.jpg",
+     "caption": "Driving up the track to the Deal Island light"
     }
    ],
    "params_generated_utc": "2026-10-07T17:54:04+00:00",
@@ -9437,7 +9442,7 @@
  ],
  "credit": "Built by SirSlidesALot, with a quiet collaborator who measured every road, has never driven one, and left a keepsake on every map for whoever stops to find it.",
  "stats": {
-  "as_of": "2026-11-27",
+  "as_of": "2026-12-03",
   "items": [
    {
     "key": "maps",
@@ -9445,7 +9450,7 @@
     "value": 25,
     "unit": "",
     "note": "25 drivable, 0 being started",
-    "as_of": "2026-11-27"
+    "as_of": "2026-12-03"
    },
    {
     "key": "roads",
@@ -9453,7 +9458,7 @@
     "value": 15692,
     "unit": "km",
     "note": "in 25 maps",
-    "as_of": "2026-11-27"
+    "as_of": "2026-12-03"
    },
    {
     "key": "events",
@@ -9461,7 +9466,7 @@
     "value": 163,
     "unit": "",
     "note": "86 time trials",
-    "as_of": "2026-11-27"
+    "as_of": "2026-12-03"
    },
    {
     "key": "area",
@@ -9469,7 +9474,7 @@
     "value": 8995,
     "unit": "km²",
     "note": "at true scale",
-    "as_of": "2026-11-27"
+    "as_of": "2026-12-03"
    },
    {
     "key": "countries",
@@ -9494,7 +9499,7 @@
      "United Kingdom",
      "United States"
     ],
-    "as_of": "2026-11-27"
+    "as_of": "2026-12-03"
    },
    {
     "key": "elevation",
@@ -9523,7 +9528,7 @@
      "swisstopo swissALTI3D",
      "theLIST Tasmania"
     ],
-    "as_of": "2026-11-27"
+    "as_of": "2026-12-03"
    }
   ]
  }
