@@ -26,7 +26,8 @@ data. These credit lines travel with them.
   Licence Ouverte Etalab 2.0.
 - **IGN BD TOPO** (building heights, wall materials and road widths of the Col de Bavella, Ouessant and the
   Col de Turini): Source: IGN, BD TOPO, Licence Ouverte Etalab 2.0.
-- **IGN BD ORTHO** (roof colours of the Col de Bavella and the Col de Turini): Source: IGN, BD ORTHO,
+- **IGN BD ORTHO** (roof colours of the Col de Bavella and the Col de Turini; the detail of Ouessant's ground
+  colour, from the 2024 flight): Source: IGN, BD ORTHO,
   Licence Ouverte Etalab 2.0.
 - **French cadastre** (Ouessant's field walls): Source: DGFiP, Plan cadastral informatisé (Etalab),
   Licence Ouverte Etalab 2.0.

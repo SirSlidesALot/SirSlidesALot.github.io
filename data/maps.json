@@ -4162,47 +4162,17 @@
     {
      "full": "maps/kinneret/01.jpg",
      "thumb": "maps/kinneret/01_t.jpg",
-     "caption": "Route 90 dropping toward the lake"
+     "caption": "The lake along its length"
     },
     {
      "full": "maps/kinneret/02.jpg",
      "thumb": "maps/kinneret/02_t.jpg",
-     "caption": "The lake along its length"
+     "caption": "From the bench, east across the lake towards Ein Gev and the Golan's edge"
     },
     {
      "full": "maps/kinneret/03.jpg",
      "thumb": "maps/kinneret/03_t.jpg",
      "caption": "Solar water heaters on the roofs of Tiberias"
-    },
-    {
-     "full": "maps/kinneret/04.jpg",
-     "thumb": "maps/kinneret/04_t.jpg",
-     "caption": "The ring road on the shore"
-    },
-    {
-     "full": "maps/kinneret/05.jpg",
-     "thumb": "maps/kinneret/05_t.jpg",
-     "caption": "Palm and olive groves"
-    },
-    {
-     "full": "maps/kinneret/06.jpg",
-     "thumb": "maps/kinneret/06_t.jpg",
-     "caption": "Dual carriageway along the water"
-    },
-    {
-     "full": "maps/kinneret/07.jpg",
-     "thumb": "maps/kinneret/07_t.jpg",
-     "caption": "Cliffs above the western shore"
-    },
-    {
-     "full": "maps/kinneret/08.jpg",
-     "thumb": "maps/kinneret/08_t.jpg",
-     "caption": "An overpass in the Galilee hills"
-    },
-    {
-     "full": "maps/kinneret/09.jpg",
-     "thumb": "maps/kinneret/09_t.jpg",
-     "caption": "The route 89 viaduct"
     }
    ],
    "params_generated_utc": "2026-09-29T07:49:17+00:00",
@@ -5268,7 +5238,8 @@
     "OpenStreetMap",
     "Sentinel-2",
     "ESA WorldCover",
-    "Copernicus GLO-30"
+    "Copernicus GLO-30",
+    "IGN orthophoto"
    ],
    "lat": 48.46614,
    "lon": -5.09343,
@@ -9417,7 +9388,7 @@
  ],
  "credit": "Built by SirSlidesALot, with a quiet collaborator who measured every road, has never driven one, and left a keepsake on every map for whoever stops to find it.",
  "stats": {
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-14",
   "items": [
    {
     "key": "maps",
@@ -9425,7 +9396,7 @@
     "value": 25,
     "unit": "",
     "note": "25 drivable, 0 being started",
-    "as_of": "2026-12-04"
+    "as_of": "2026-12-14"
    },
    {
     "key": "roads",
@@ -9433,7 +9404,7 @@
     "value": 15692,
     "unit": "km",
     "note": "in 25 maps",
-    "as_of": "2026-12-04"
+    "as_of": "2026-12-14"
    },
    {
     "key": "events",
@@ -9441,7 +9412,7 @@
     "value": 163,
     "unit": "",
     "note": "86 time trials",
-    "as_of": "2026-12-04"
+    "as_of": "2026-12-14"
    },
    {
     "key": "area",
@@ -9449,7 +9420,7 @@
     "value": 8995,
     "unit": "km²",
     "note": "at true scale",
-    "as_of": "2026-12-04"
+    "as_of": "2026-12-14"
    },
    {
     "key": "countries",
@@ -9474,7 +9445,7 @@
      "United Kingdom",
      "United States"
     ],
-    "as_of": "2026-12-04"
+    "as_of": "2026-12-14"
    },
    {
     "key": "elevation",
@@ -9503,7 +9474,7 @@
      "swisstopo swissALTI3D",
      "theLIST Tasmania"
     ],
-    "as_of": "2026-12-04"
+    "as_of": "2026-12-14"
    }
   ]
  }
