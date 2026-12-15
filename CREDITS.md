@@ -15,7 +15,7 @@ data. These credit lines travel with them.
   rights reserved.
 - **Sentinel-2** (terrain colour): Contains modified Copernicus Sentinel data 2025;
   for Jeju, 2022; for Fjallabak, 2020; for Trollstigen, 2019; for the Hiraethog Moors, Cwm Pennant, Sweet Lamb,
-  the Black Canyon, Grossglockner and Umbrail, 2023; for Sölden and Dead Horse Point, 2022; for Black Bear Pass and El Hierro, 2021;
+  the Sweet Lamb Crossover, the Black Canyon, Grossglockner and Umbrail, 2023; for Sölden and Dead Horse Point, 2022; for Black Bear Pass and El Hierro, 2021;
   for Mount Washington, 2026; for the Wakatipu Basin, 2024.
 - **ESA WorldCover** (forest and bare ground on most maps):
   © ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data
@@ -35,8 +35,8 @@ data. These credit lines travel with them.
 - **Environment Agency LiDAR** (terrain of Hardknott Pass): © Environment Agency
   copyright and/or database right 2022. All rights reserved. Licensed under the
   [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).
-- **Ordnance Survey OSTN15** (the British grid transformation of Hardknott Pass, the Hiraethog Moors, Cwm Pennant and
-  Sweet Lamb):
+- **Ordnance Survey OSTN15** (the British grid transformation of Hardknott Pass, the Hiraethog Moors, Cwm Pennant,
+  Sweet Lamb and the Sweet Lamb Crossover):
   OSTN15 © Crown copyright 2016, Ordnance Survey, BSD 2-clause licence.
 - **ArcticDEM** (terrain of Fjallabak): DEMs provided by the Polar Geospatial Center
   under NSF-OPP awards 1043681, 1559691, 1542736, 1810976, and 2129685. CC BY 4.0.
@@ -54,7 +54,8 @@ data. These credit lines travel with them.
   Finland Elevation model 2 m, 03/2020-02/2025, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 - **LINZ LiDAR** (terrain of the Wakatipu Basin): Sourced from the LINZ Data Service and licensed by Otago Regional
   Council / Queenstown-Lakes District Council for re-use under the Creative Commons Attribution 4.0 International licence.
-- **Welsh Government LiDAR** (terrain of the Hiraethog Moors, Cwm Pennant and Sweet Lamb): Contains public sector
+- **Welsh Government LiDAR** (terrain of the Hiraethog Moors, Cwm Pennant, Sweet Lamb and the Sweet Lamb
+  Crossover): Contains public sector
   information licensed under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).
 - **IGN Spain MDT02** (terrain of Masca and El Hierro): derived from MDT02 CC-BY 4.0 scne.es
   (Instituto Geográfico Nacional / CNIG).
