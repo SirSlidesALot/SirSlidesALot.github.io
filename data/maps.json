@@ -4162,17 +4162,17 @@
     {
      "full": "maps/kinneret/01.jpg",
      "thumb": "maps/kinneret/01_t.jpg",
-     "caption": "The lake along its length"
+     "caption": "From the bench, east across the lake towards Ein Gev and the Golan's edge"
     },
     {
      "full": "maps/kinneret/02.jpg",
      "thumb": "maps/kinneret/02_t.jpg",
-     "caption": "From the bench, east across the lake towards Ein Gev and the Golan's edge"
+     "caption": "The lake along its length"
     },
     {
      "full": "maps/kinneret/03.jpg",
      "thumb": "maps/kinneret/03_t.jpg",
-     "caption": "Solar water heaters on the roofs of Tiberias"
+     "caption": "Palm and olive groves"
     }
    ],
    "params_generated_utc": "2026-09-29T07:49:17+00:00",
@@ -7098,7 +7098,8 @@
     "Ordnance Survey OSTN15",
     "Sentinel-2",
     "ESA WorldCover",
-    "OpenStreetMap"
+    "OpenStreetMap",
+    "Copernicus GLO-30"
    ],
    "lat": 52.43429,
    "lon": -3.70011,
@@ -7154,10 +7155,10 @@
     {
      "full": "maps/sweetlamb_crossover/03.jpg",
      "thumb": "maps/sweetlamb_crossover/03_t.jpg",
-     "caption": "The flyover's deck from the side, looking north-north-east"
+     "caption": "From the bench on the infield rise, north-north-east to the flyover, side-on"
     }
    ],
-   "params_generated_utc": "2026-12-14T08:33:25+00:00",
+   "params_generated_utc": "2026-12-15T16:26:03+00:00",
    "elev_min_m": 313,
    "elev_max_m": 478,
    "plate": {
@@ -7470,7 +7471,8 @@
     "Ordnance Survey OSTN15",
     "Sentinel-2",
     "ESA WorldCover",
-    "OpenStreetMap"
+    "OpenStreetMap",
+    "Copernicus GLO-30"
    ],
    "lat": 52.4308,
    "lon": -3.7076,
@@ -7516,7 +7518,7 @@
     {
      "full": "maps/sweetlamb/01.jpg",
      "thumb": "maps/sweetlamb/01_t.jpg",
-     "caption": "The second crossing from above, looking east-north-east: the lap runs over itself, flat, between tyre walls"
+     "caption": "The whole venue from the air, looking north-west: the lap, the joker and the paddock under the forest"
     },
     {
      "full": "maps/sweetlamb/02.jpg",
@@ -10505,7 +10507,7 @@
  ],
  "credit": "Built by SirSlidesALot, with a quiet collaborator who measured every road, has never driven one, and left a keepsake on every map for whoever stops to find it.",
  "stats": {
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-18",
   "items": [
    {
     "key": "maps",
@@ -10513,7 +10515,7 @@
     "value": 28,
     "unit": "",
     "note": "28 drivable, 0 being started",
-    "as_of": "2026-12-15"
+    "as_of": "2026-12-18"
    },
    {
     "key": "roads",
@@ -10521,7 +10523,7 @@
     "value": 15714,
     "unit": "km",
     "note": "in 28 maps",
-    "as_of": "2026-12-15"
+    "as_of": "2026-12-18"
    },
    {
     "key": "events",
@@ -10529,7 +10531,7 @@
     "value": 173,
     "unit": "",
     "note": "92 time trials",
-    "as_of": "2026-12-15"
+    "as_of": "2026-12-18"
    },
    {
     "key": "area",
@@ -10537,7 +10539,7 @@
     "value": 9014,
     "unit": "km²",
     "note": "at true scale",
-    "as_of": "2026-12-15"
+    "as_of": "2026-12-18"
    },
    {
     "key": "countries",
@@ -10562,7 +10564,7 @@
      "United Kingdom",
      "United States"
     ],
-    "as_of": "2026-12-15"
+    "as_of": "2026-12-18"
    },
    {
     "key": "elevation",
@@ -10591,7 +10593,7 @@
      "swisstopo swissALTI3D",
      "theLIST Tasmania"
     ],
-    "as_of": "2026-12-15"
+    "as_of": "2026-12-18"
    }
   ]
  }
